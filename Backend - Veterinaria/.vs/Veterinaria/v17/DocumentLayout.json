@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\controllers\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\controllers\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\controllers\\veterinarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\controllers\\veterinarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\controllers\\mascotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\controllers\\mascotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\models\\veterinariacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\models\\veterinariacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\controllers\\serviciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\controllers\\serviciocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\crearserviciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\crearserviciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\serviciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\serviciodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\creacitadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\creacitadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\citaresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\citaresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\cambiarestadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\cambiarestadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\editarcitadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\editarcitadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\veterinariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\veterinariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\personadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\personadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|c:\\users\\user\\desktop\\backend - veterinaria\\veterinaria\\dtos\\mascotalistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB8E69C-5D50-4308-8403-B0BED5773BC2}|Veterinaria\\Veterinaria.csproj|solutionrelative:veterinaria\\dtos\\mascotalistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Veterinaria\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwFcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T22:28:01.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Models\\Usuario.cs",
+              "RelativeToolTip": "Veterinaria\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T22:23:34.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CitaResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CitaResponseDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\CitaResponseDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CitaResponseDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\CitaResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:48:32.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VeterinariosController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\VeterinariosController.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Controllers\\VeterinariosController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\VeterinariosController.cs",
+              "RelativeToolTip": "Veterinaria\\Controllers\\VeterinariosController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:05:51.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "Veterinaria\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:02:21.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MascotasController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\MascotasController.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Controllers\\MascotasController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\MascotasController.cs",
+              "RelativeToolTip": "Veterinaria\\Controllers\\MascotasController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T07:01:34.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonaController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\PersonaController.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Controllers\\PersonaController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\PersonaController.cs",
+              "RelativeToolTip": "Veterinaria\\Controllers\\PersonaController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T00:04:56.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Program.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Program.cs",
+              "RelativeToolTip": "Veterinaria\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T14:43:02.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditarCitaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\EditarCitaDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\EditarCitaDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\EditarCitaDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\EditarCitaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:49:31.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VeterinariaContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Models\\VeterinariaContext.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Models\\VeterinariaContext.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Models\\VeterinariaContext.cs",
+              "RelativeToolTip": "Veterinaria\\Models\\VeterinariaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T06:03:27.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServicioController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\ServicioController.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\Controllers\\ServicioController.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\Controllers\\ServicioController.cs",
+              "RelativeToolTip": "Veterinaria\\Controllers\\ServicioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T06:45:05.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServicioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\ServicioDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\ServicioDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\ServicioDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\ServicioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T06:47:13.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CrearServicioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CrearServicioDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\CrearServicioDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CrearServicioDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\CrearServicioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T06:48:04.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CambiarEstadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CambiarEstadoDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\CambiarEstadoDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CambiarEstadoDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\CambiarEstadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:47:21.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreaCitaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CreaCitaDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\CreaCitaDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\CreaCitaDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\CreaCitaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:35:08.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VeterinarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\VeterinarioDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\VeterinarioDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\VeterinarioDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\VeterinarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T05:08:29.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PersonaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\PersonaDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\PersonaDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\PersonaDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\PersonaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T00:04:20.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MascotaListDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\MascotaListDTO.cs",
+              "RelativeDocumentMoniker": "Veterinaria\\DTOs\\MascotaListDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\Backend - Veterinaria\\Veterinaria\\DTOs\\MascotaListDTO.cs",
+              "RelativeToolTip": "Veterinaria\\DTOs\\MascotaListDTO.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvxIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T00:59:47.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
